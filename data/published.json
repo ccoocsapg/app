@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-26.2",
+  "version": "2026-12-18.1",
   "sourceRoot": {
     "id": "1jhlNnz7VUSE-o4pvU0gtmoR8okMD2Xsb",
     "name": "WEB APP · CCOO CSAPG"
@@ -1479,6 +1479,409 @@
     }
   ],
   "meetings": [
+    {
+      "id": "festius-locals-catalunya-2027-2026-12-18",
+      "contentType": "communication",
+      "date": "2026-12-18",
+      "category": "comunicatshrsc",
+      "source": "ccoo",
+      "title": {
+        "ca": "Publicades les festes locals de 2027 · calendari de Catalunya, Garraf i Alt Penedès",
+        "es": "Publicadas las fiestas locales de 2027 · calendario de Catalunya, Garraf y Alt Penedès"
+      },
+      "intro": {
+        "ca": "El DOGC ha publicat les festes locals de 2027. Et resumim els 12 festius generals de Catalunya i les dates dels municipis més propers als centres del CSAPG.",
+        "es": "El DOGC ha publicado las fiestas locales de 2027. Resumimos los 12 festivos generales de Catalunya y las fechas de los municipios cercanos a los centros del CSAPG."
+      },
+      "sections": [
+        {
+          "title": {
+            "ca": "Festius generals a Catalunya l’any 2027",
+            "es": "Festivos generales en Catalunya en 2027"
+          },
+          "bullets": {
+            "ca": [
+              "1 de gener (divendres): Cap d’Any",
+              "6 de gener (dimecres): Reis",
+              "26 de març (divendres): Divendres Sant",
+              "29 de març (dilluns): Dilluns de Pasqua",
+              "1 de maig (dissabte): Festa del Treball",
+              "24 de juny (dijous): Sant Joan",
+              "11 de setembre (dissabte): Diada Nacional de Catalunya",
+              "12 d’octubre (dimarts): Festa Nacional d’Espanya",
+              "1 de novembre (dilluns): Tots Sants",
+              "6 de desembre (dilluns): Dia de la Constitució",
+              "8 de desembre (dimecres): Immaculada Concepció",
+              "25 de desembre (dissabte): Nadal"
+            ],
+            "es": [
+              "1 de enero (viernes): Año Nuevo",
+              "6 de enero (miércoles): Reyes",
+              "26 de marzo (viernes): Viernes Santo",
+              "29 de marzo (lunes): Lunes de Pascua",
+              "1 de mayo (sábado): Fiesta del Trabajo",
+              "24 de junio (jueves): San Juan",
+              "11 de septiembre (sábado): Diada de Catalunya",
+              "12 de octubre (martes): Fiesta Nacional de España",
+              "1 de noviembre (lunes): Todos los Santos",
+              "6 de diciembre (lunes): Día de la Constitución",
+              "8 de diciembre (miércoles): Inmaculada Concepción",
+              "25 de diciembre (sábado): Navidad"
+            ]
+          }
+        },
+        {
+          "title": {
+            "ca": "Festius locals del Garraf i l’Alt Penedès",
+            "es": "Festivos locales del Garraf y el Alt Penedès"
+          },
+          "bullets": {
+            "ca": [
+              "Vilanova i la Geltrú: 8 de febrer i 5 d’agost.",
+              "Sant Pere de Ribes: 25 de gener i 29 de juny.",
+              "Les Roquetes: 12 de febrer i 25 de juny.",
+              "Vilafranca del Penedès: 30 i 31 d’agost.",
+              "Sitges: 24 d’agost i 23 de setembre.",
+              "Cubelles: 30 de juliol i 16 d’agost.",
+              "Olivella: 25 de juny i 7 de desembre.",
+              "Canyelles: el DOGC indica «proposta no formulada»."
+            ],
+            "es": [
+              "Vilanova i la Geltrú: 8 de febrero y 5 de agosto.",
+              "Sant Pere de Ribes: 25 de enero y 29 de junio.",
+              "Les Roquetes: 12 de febrero y 25 de junio.",
+              "Vilafranca del Penedès: 30 y 31 de agosto.",
+              "Sitges: 24 de agosto y 23 de septiembre.",
+              "Cubelles: 30 de julio y 16 de agosto.",
+              "Olivella: 25 de junio y 7 de diciembre.",
+              "Canyelles: el DOGC indica «propuesta no formulada»."
+            ]
+          }
+        },
+        {
+          "title": {
+            "ca": "Aplicació als centres sanitaris",
+            "es": "Aplicación en centros sanitarios"
+          },
+          "bullets": {
+            "ca": [
+              "La data dels festius és oficial; els torns, descansos i compensacions s’han de consultar al calendari de centre, pactes i conveni aplicables.",
+              "Al territori d’Aran, el dilluns 29 de març se substitueix pel dijous 17 de juny.",
+              "L’Ordre EMT/252/2026 es va publicar el 16/12/2026; els festius generals ja s’havien publicat l’01/04/2026."
+            ],
+            "es": [
+              "Las fechas de los festivos son oficiales; los turnos, descansos y compensaciones deben revisarse según el calendario del centro, pactos y convenio aplicables.",
+              "En el territorio de Aran se sustituye el lunes 29 de marzo por el jueves 17 de junio.",
+              "La Orden EMT/252/2026 se publicó el 16/12/2026; los festivos generales ya se habían publicado el 01/04/2026."
+            ]
+          }
+        }
+      ],
+      "warning": {
+        "ca": "L’ordre recull municipis sense proposta de festes locals en termini. Consulta eventuals actualitzacions.",
+        "es": "La orden recoge municipios sin propuesta de fiestas locales en plazo. Consulta posibles actualizaciones."
+      },
+      "sourceNote": {
+        "ca": "DOGC núm. 9816, de 16/12/2026, Ordre EMT/252/2026; DOGC núm. 9637, d’01/04/2026, Ordre EMT/52/2026. Resum informatiu de CCOO CSAPG.",
+        "es": "DOGC n.º 9816, de 16/12/2026, Orden EMT/252/2026; DOGC n.º 9637, de 01/04/2026, Orden EMT/52/2026. Resumen informativo de CCOO CSAPG."
+      },
+      "actions": [
+        {
+          "label": {
+            "ca": "Consultar festes locals al DOGC",
+            "es": "Consultar fiestas locales en el DOGC"
+          },
+          "url": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9816/2184885.pdf",
+          "style": "primary"
+        },
+        {
+          "label": {
+            "ca": "Calendari general de Catalunya",
+            "es": "Calendario general de Catalunya"
+          },
+          "url": "https://portaljuridic.gencat.cat/ca/detalls/noticia/calendari_festes_laborals_catalunya_2027_dogc",
+          "style": "outline"
+        }
+      ],
+      "tags": [
+        "festius",
+        "festius 2027",
+        "festes locals",
+        "calendari laboral",
+        "garraf",
+        "alt penedes",
+        "vilanova",
+        "sant pere de ribes",
+        "les roquetes",
+        "vilafranca",
+        "sitges",
+        "csapg",
+        "jornada"
+      ]
+    },
+    {
+      "id": "formacio-nadal-orion-ccoo-2026-12-18",
+      "contentType": "training",
+      "date": "2026-12-18",
+      "category": "formacio",
+      "source": "ccoo",
+      "title": {
+        "ca": "Oferta de Nadal CCOO: cursos UCAV i CFC des de 12 € · fins al 10/01/2027",
+        "es": "Oferta de Navidad CCOO: cursos UCAV y CFC desde 12 € · hasta el 10/01/2027"
+      },
+      "intro": {
+        "ca": "Descomptes exclusius per a l’afiliació a CCOO fins al 10 de gener. Nova plataforma ORION i actualització de la fitxa 3x2.",
+        "es": "Descuentos exclusivos para la afiliación a CCOO hasta el 10 de enero. Nueva plataforma ORION y actualización de la ficha 3x2."
+      },
+      "paragraphs": {
+        "ca": [
+          "La Federació de Sanitat de CCOO de Catalunya ofereix una promoció especial per a afiliats i afiliades a través d’ORION Formació, vàlida fins al 10 de gener de 2027.",
+          "ORION, EGS, BAC Formación i Oposita Formación han unificat la seva oferta al portal orionformacion.com."
+        ],
+        "es": [
+          "La Federación de Sanidad de CCOO de Catalunya ofrece una promoción especial para personas afiliadas a través de ORION Formación, válida hasta el 10 de enero de 2027.",
+          "ORION, EGS, BAC Formación y Oposita Formación han unificado su oferta en orionformacion.com."
+        ]
+      },
+      "deadline": {
+        "ca": "Promoció de Nadal vàlida fins al 10/01/2027",
+        "es": "Promoción de Navidad válida hasta el 10/01/2027"
+      },
+      "offers": [
+        {
+          "label": {
+            "ca": "UCAV · 25 a 75 hores",
+            "es": "UCAV · 25 a 75 horas"
+          },
+          "value": "18 €"
+        },
+        {
+          "label": {
+            "ca": "UCAV · 100 a 150 hores",
+            "es": "UCAV · 100 a 150 horas"
+          },
+          "value": "21 €"
+        },
+        {
+          "label": {
+            "ca": "UCAV · 175 a 250 hores",
+            "es": "UCAV · 175 a 250 horas"
+          },
+          "value": "24 €"
+        },
+        {
+          "label": {
+            "ca": "CFC · 20 hores",
+            "es": "CFC · 20 horas"
+          },
+          "value": "12 €"
+        },
+        {
+          "label": {
+            "ca": "CFC · 30 a 40 hores",
+            "es": "CFC · 30 a 40 horas"
+          },
+          "value": "15 €"
+        },
+        {
+          "label": {
+            "ca": "CFC · més de 50 hores",
+            "es": "CFC · más de 50 horas"
+          },
+          "value": "17 €"
+        }
+      ],
+      "codes": [
+        {
+          "label": {
+            "ca": "Curs individual",
+            "es": "Curso individual"
+          },
+          "code": "XMASCCOOCAT"
+        },
+        {
+          "label": {
+            "ca": "Pack 4 cursos UCAV",
+            "es": "Pack 4 cursos UCAV"
+          },
+          "code": "UCAV4CCOOCAT"
+        },
+        {
+          "label": {
+            "ca": "Pack 3 cursos CFC",
+            "es": "Pack 3 cursos CFC"
+          },
+          "code": "CFC3CCOOCAT"
+        },
+        {
+          "label": {
+            "ca": "Pack 4 cursos CFC",
+            "es": "Pack 4 cursos CFC"
+          },
+          "code": "CFC4CCOOCAT"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "ca": "Com fer la inscripció",
+            "es": "Cómo inscribirse"
+          },
+          "bullets": {
+            "ca": [
+              "Entra a orionformacion.com.",
+              "A «Sindicatos», selecciona «CCOO CATALUÑA».",
+              "A «Promociones», tria el curs o pack.",
+              "Introdueix el codi de descompte corresponent."
+            ],
+            "es": [
+              "Accede a orionformacion.com.",
+              "En «Sindicatos», selecciona «CCOO CATALUÑA».",
+              "En «Promociones», elige el curso o pack.",
+              "Introduce el código de descuento correspondiente."
+            ]
+          }
+        },
+        {
+          "title": {
+            "ca": "Campanya 3x2: dades bancàries actualitzades",
+            "es": "Campaña 3x2: datos bancarios actualizados"
+          },
+          "bullets": {
+            "ca": [
+              "Beneficiari: ORION FORMACIÓN GLOBAL S.L.",
+              "IBAN: ES71 2100 2188 8102 0095 8491.",
+              "Per a la fitxa de matrícula 3x2, cal enviar full de matrícula, justificant de transferència i còpia del DNI a formacio.sanitat@ccoo.cat.",
+              "El 3x2 és una oferta diferenciada: cal confirmar-ne les condicions i la vigència; no s’ha d’assumir acumulació amb la campanya de Nadal."
+            ],
+            "es": [
+              "Beneficiario: ORION FORMACIÓN GLOBAL S.L.",
+              "IBAN: ES71 2100 2188 8102 0095 8491.",
+              "Para la ficha de matrícula 3x2, debe enviarse matrícula cumplimentada, justificante de transferencia y copia del DNI a formacio.sanitat@ccoo.cat.",
+              "El 3x2 es una oferta diferenciada: hay que confirmar condiciones y vigencia; no debe asumirse su acumulación con la campaña de Navidad."
+            ]
+          }
+        }
+      ],
+      "warning": {
+        "ca": "Abans de pagar o matricular-te, comprova l’acreditació del curs i la seva valoració en el procés on el vulguis presentar.",
+        "es": "Antes de pagar o matricularte, comprueba la acreditación del curso y su valoración en el proceso en que desees presentarlo."
+      },
+      "sourceNote": {
+        "ca": "Informació de la Federació de Sanitat de CCOO de Catalunya, comunicacions del 10 i 17 de desembre de 2026, cartell UCAV/CFC i fitxa de matrícula 3x2 actualitzada.",
+        "es": "Información de la Federación de Sanidad de CCOO de Catalunya, comunicaciones del 10 y 17 de diciembre de 2026, cartel UCAV/CFC y ficha de matrícula 3x2 actualizada."
+      },
+      "actions": [
+        {
+          "label": {
+            "ca": "Veure cursos i promocions",
+            "es": "Ver cursos y promociones"
+          },
+          "url": "https://orionformacion.com/",
+          "style": "primary"
+        },
+        {
+          "label": {
+            "ca": "Consultes a CCOO Formació",
+            "es": "Consultas a CCOO Formación"
+          },
+          "url": "mailto:formacio.sanitat@ccoo.cat",
+          "style": "outline"
+        }
+      ],
+      "contact": "formacio.sanitat@ccoo.cat",
+      "tags": [
+        "formacio",
+        "cursos",
+        "nadal",
+        "orion",
+        "cfc",
+        "ucav",
+        "ccoo",
+        "afiliacio",
+        "3x2",
+        "descomptes",
+        "descuentos",
+        "2026",
+        "2027"
+      ]
+    },
+    {
+      "id": "iv-conveni-siscat-perspectives-2026-12-18",
+      "contentType": "communication",
+      "date": "2026-12-18",
+      "category": "negociadora",
+      "source": "ccoo",
+      "title": {
+        "ca": "IV Conveni SISCAT: perspectives d’avenços rellevants, encara pendents de confirmació",
+        "es": "IV Convenio SISCAT: perspectivas de avances relevantes, todavía pendientes de confirmación"
+      },
+      "intro": {
+        "ca": "La negociació continua oberta. Hi ha senyals que conviden a un optimisme prudent, però les propostes no són drets vigents fins que quedin formalment acordades.",
+        "es": "La negociación sigue abierta. Hay señales que invitan a un optimismo prudente, pero las propuestas no son derechos vigentes hasta que queden formalmente acordadas."
+      },
+      "paragraphs": {
+        "ca": [
+          "CCOO Sanitat · CSAPG segueix amb atenció l’evolució de la negociació del IV Conveni SISCAT. Les darreres converses apunten a possibles avenços que podrien tenir una repercussió important per als professionals de la sanitat concertada.",
+          "És una perspectiva encoratjadora, però encara no permet confirmar cap millora concreta. El resultat dependrà d’un eventual acord i del text definitiu.",
+          "Volem informar sense generar falses expectatives: no divulgarem dades, imports, terminis ni documents interns que no hagin estat confirmats oficialment.",
+          "Quan disposem d’informació pública contrastada, l’explicarem de manera clara, amb especial atenció a l’aplicació real als llocs de treball."
+        ],
+        "es": [
+          "CCOO Sanitat · CSAPG sigue con atención la evolución de la negociación del IV Convenio SISCAT. Las últimas conversaciones apuntan a posibles avances que podrían tener una repercusión importante para los profesionales de la sanidad concertada.",
+          "Es una perspectiva alentadora, pero todavía no permite confirmar ninguna mejora concreta. El resultado dependerá de un eventual acuerdo y del texto definitivo.",
+          "Queremos informar sin generar falsas expectativas: no difundiremos datos, importes, plazos ni documentos internos que no estén confirmados oficialmente.",
+          "Cuando dispongamos de información pública contrastada, la explicaremos de forma clara, prestando especial atención a su aplicación real en los centros de trabajo."
+        ]
+      },
+      "sections": [
+        {
+          "title": {
+            "ca": "Compromís amb la informació rigorosa",
+            "es": "Compromiso con la información rigurosa"
+          },
+          "bullets": {
+            "ca": [
+              "Seguirem defensant millores efectives per al conjunt de persones treballadores.",
+              "Caldrà valorar el text final, les condicions i la seva aplicació, no només els titulars.",
+              "Informarem quan hi hagi una comunicació oficial contrastada."
+            ],
+            "es": [
+              "Seguiremos defendiendo mejoras efectivas para el conjunto de trabajadores y trabajadoras.",
+              "Será necesario valorar el texto final, las condiciones y su aplicación, no solo los titulares.",
+              "Informaremos cuando haya una comunicación oficial contrastada."
+            ]
+          }
+        }
+      ],
+      "warning": {
+        "ca": "Informació sobre negociacions en curs. No equival a un acord signat ni a drets nous vigents.",
+        "es": "Información sobre negociaciones en curso. No equivale a un acuerdo firmado ni a nuevos derechos vigentes."
+      },
+      "sourceNote": {
+        "ca": "Nota informativa de CCOO CSAPG redactada el 18/12/2026. La informació pública sobre el procés de negociació s’ha de contrastar amb els comunicats oficials de les organitzacions negociadores. No inclou informació interna ni propostes pendents.",
+        "es": "Nota informativa de CCOO CSAPG redactada el 18/12/2026. La información pública sobre el proceso de negociación debe contrastarse con los comunicados oficiales de las organizaciones negociadoras. No incluye información interna ni propuestas pendientes."
+      },
+      "actions": [
+        {
+          "label": {
+            "ca": "CCOO Sanitat · Conveni SISCAT",
+            "es": "CCOO Sanitat · Convenio SISCAT"
+          },
+          "url": "https://www.ccoo.cat/sanitat/sanitat-concertada/",
+          "style": "primary"
+        }
+      ],
+      "tags": [
+        "siscat",
+        "iv conveni",
+        "negociacio",
+        "conveni col·lectiu",
+        "ccoo",
+        "sanitat concertada",
+        "csapg"
+      ]
+    },
     {
       "id": "ampliacio-permisos-dol-naixement-cures-2026-11-24",
       "contentType": "communication",
