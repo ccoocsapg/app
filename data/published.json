@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18.1",
+  "version": "2026-12-22.1",
   "sourceRoot": {
     "id": "1jhlNnz7VUSE-o4pvU0gtmoR8okMD2Xsb",
     "name": "WEB APP · CCOO CSAPG"
@@ -1479,6 +1479,164 @@
     }
   ],
   "meetings": [
+    {
+      "id": "hrsc-respectans-tolerancia-zero-2026-12-22",
+      "contentType": "communication",
+      "date": "2026-12-22",
+      "category": "comunicatshrsc",
+      "source": "ccoo",
+      "title": {
+        "ca": "Respecta’ns: a Sant Camil, cap agressió sense notificar",
+        "es": "Respétanos: en Sant Camil, ninguna agresión sin notificar"
+      },
+      "intro": {
+        "ca": "La campanya «Respecta’ns» del Departament de Salut ens recorda que la violència a la feina no és només física. Els insults, les amenaces, les intimidacions i les discriminacions tampoc no són acceptables. A l’Hospital Residència Sant Camil, no ho normalitzem.",
+        "es": "La campaña «Respétanos» del Departament de Salut nos recuerda que la violencia en el trabajo no es solo física. Los insultos, las amenazas, las intimidaciones y las discriminaciones tampoco son aceptables. En el Hospital Residència Sant Camil, no lo normalicemos."
+      },
+      "paragraphs": {
+        "ca": [
+          "La Generalitat ha reforçat aquest desembre de 2026 la campanya de tolerància zero a la violència contra els professionals de la salut, impulsada a través de l’OSVASC. Des de CCOO Sant Camil reclamem un entorn segur i respectuós per a totes les persones treballadores, siguin assistencials o de suport.",
+          "El missatge és senzill: si pateixes una agressió, no la minimitzis. Comunicar-la permet identificar riscos i reclamar mesures reals de prevenció, protecció i acompanyament."
+        ],
+        "es": [
+          "La Generalitat ha reforzado este diciembre de 2026 la campaña de tolerancia cero a la violencia contra los profesionales de la salud, impulsada a través del OSVASC. Desde CCOO Sant Camil reclamamos un entorno seguro y respetuoso para todas las personas trabajadoras, tanto asistenciales como de apoyo.",
+          "El mensaje es sencillo: si sufres una agresión, no le quites importancia. Comunicarla permite identificar riesgos y reclamar medidas reales de prevención, protección y acompañamiento."
+        ]
+      },
+      "sections": [
+        {
+          "title": {
+            "ca": "Quines conductes també són violència?",
+            "es": "¿Qué conductas también son violencia?"
+          },
+          "bullets": {
+            "ca": [
+              "Cridar, insultar, intimidar o amenaçar, també a través de les xarxes socials.",
+              "Discriminar o humiliar per motius de sexe, origen, ètnia, religió o altres circumstàncies.",
+              "Empènyer, colpejar, trencar objectes o agredir físicament."
+            ],
+            "es": [
+              "Gritar, insultar, intimidar o amenazar, también a través de redes sociales.",
+              "Discriminar o humillar por motivos de sexo, origen, etnia, religión u otras circunstancias.",
+              "Empujar, golpear, romper objetos o agredir físicamente."
+            ]
+          }
+        },
+        {
+          "title": {
+            "ca": "Què has de fer si et passa a Sant Camil?",
+            "es": "¿Qué hacer si te ocurre en Sant Camil?"
+          },
+          "bullets": {
+            "ca": [
+              "Prioritza la teva seguretat i demana ajuda immediata si hi ha risc.",
+              "Comunica els fets a la persona responsable i segueix el circuit intern de seguretat i prevenció del centre.",
+              "Notifica l’incident a través del registre OSVASC de Sant Camil, encara que sigui una agressió verbal i no hi hagi lesions.",
+              "Anota la data, el lloc, els fets i els possibles testimonis, respectant sempre la confidencialitat.",
+              "Si necessites orientació o acompanyament, contacta amb la Secció Sindical de CCOO de l’HRSC."
+            ],
+            "es": [
+              "Prioriza tu seguridad y pide ayuda inmediata si existe riesgo.",
+              "Comunica los hechos a la persona responsable y sigue el circuito interno de seguridad y prevención del centro.",
+              "Notifica el incidente a través del registro OSVASC de Sant Camil, aunque sea una agresión verbal y no haya lesiones.",
+              "Anota la fecha, el lugar, los hechos y los posibles testigos, respetando siempre la confidencialidad.",
+              "Si necesitas orientación o acompañamiento, contacta con la Sección Sindical de CCOO del HRSC."
+            ]
+          }
+        },
+        {
+          "title": {
+            "ca": "El compromís de CCOO a l’HRSC",
+            "es": "El compromiso de CCOO en el HRSC"
+          },
+          "bullets": {
+            "ca": [
+              "Reclamar protocols clars, accessibles i coneguts per tota la plantilla.",
+              "Exigir mesures de prevenció, protecció i seguiment dels incidents, sense culpabilitzar les persones afectades.",
+              "Oferir suport sindical i acompanyament a qui pateixi una situació de violència."
+            ],
+            "es": [
+              "Reclamar protocolos claros, accesibles y conocidos por toda la plantilla.",
+              "Exigir medidas de prevención, protección y seguimiento de los incidentes, sin culpabilizar a las personas afectadas.",
+              "Ofrecer apoyo sindical y acompañamiento a quien sufra una situación de violencia."
+            ]
+          }
+        }
+      ],
+      "warning": {
+        "ca": "La notificació a l’OSVASC no substitueix els protocols interns ni l’assistència urgent quan calgui. No difonguis dades personals de pacients ni informació confidencial. La violència no forma part de la nostra feina.",
+        "es": "La notificación al OSVASC no sustituye los protocolos internos ni la asistencia urgente cuando sea necesaria. No difundas datos personales de pacientes ni información confidencial. La violencia no forma parte de nuestro trabajo."
+      },
+      "sourceNote": {
+        "ca": "Informació basada en la campanya oficial «Respecta’ns» del Departament de Salut (03/12/2026), els materials de Canal Salut i el comunicat de CCOO Sant Camil sobre notificacions (21/10/2026). Resum sindical informatiu.",
+        "es": "Información basada en la campaña oficial «Respétanos» del Departament de Salut (03/12/2026), los materiales de Canal Salut y el comunicado de CCOO Sant Camil sobre notificaciones (21/10/2026). Resumen sindical informativo."
+      },
+      "actions": [
+        {
+          "label": {
+            "ca": "Notificar una agressió · Sant Camil",
+            "es": "Notificar una agresión · Sant Camil"
+          },
+          "url": "https://osvasc.salut.gencat.cat/cs-penedes-garraf-sant-camil/notificar",
+          "style": "primary"
+        },
+        {
+          "label": {
+            "ca": "Com notificar i informació OSVASC",
+            "es": "Cómo notificar e información OSVASC"
+          },
+          "url": "https://canalsalut.gencat.cat/ca/professionals/violencia/",
+          "style": "outline"
+        },
+        {
+          "label": {
+            "ca": "Campanya oficial i vídeo",
+            "es": "Campaña oficial y vídeo"
+          },
+          "url": "https://canalsalut.gencat.cat/ca/detalls/noticia/2026-12-03-respectans",
+          "style": "outline"
+        },
+        {
+          "label": {
+            "ca": "Descarregar el cartell oficial",
+            "es": "Descargar el cartel oficial"
+          },
+          "url": "https://scientiasalut.gencat.cat/handle/11351/15834",
+          "style": "outline"
+        },
+        {
+          "label": {
+            "ca": "Contacta amb CCOO Sant Camil",
+            "es": "Contacta con CCOO Sant Camil"
+          },
+          "url": "mailto:ccoohrsc@csapg.cat",
+          "style": "outline"
+        }
+      ],
+      "contact": "ccoohrsc@csapg.cat",
+      "tags": [
+        "respectans",
+        "respétanos",
+        "tolerancia zero",
+        "tolerancia cero",
+        "osvasc",
+        "violencia",
+        "violència sanitària",
+        "agressions",
+        "agresiones",
+        "hrsc",
+        "sant camil",
+        "ccoo",
+        "prevencio",
+        "prevención",
+        "insults",
+        "amenaces",
+        "amenazas",
+        "notificacio",
+        "notificación",
+        "desembre 2026"
+      ]
+    },
     {
       "id": "festius-locals-catalunya-2027-2026-12-18",
       "contentType": "communication",
