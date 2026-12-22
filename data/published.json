@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22.1",
+  "version": "2026-12-22.2",
   "sourceRoot": {
     "id": "1jhlNnz7VUSE-o4pvU0gtmoR8okMD2Xsb",
     "name": "WEB APP · CCOO CSAPG"
@@ -1531,14 +1531,16 @@
             "ca": [
               "Prioritza la teva seguretat i demana ajuda immediata si hi ha risc.",
               "Comunica els fets a la persona responsable i segueix el circuit intern de seguretat i prevenció del centre.",
-              "Notifica l’incident a través del registre OSVASC de Sant Camil, encara que sigui una agressió verbal i no hi hagi lesions.",
+              "Si l’agressió és externa (d’un pacient, familiar o d’una altra persona aliena a l’organització), notifica-la al registre OSVASC de Sant Camil, també si és verbal i no hi ha lesions.",
+              "Si la violència es produeix entre professionals, utilitza el circuit intern corresponent: aquest formulari OSVASC no està previst per a aquests casos.",
               "Anota la data, el lloc, els fets i els possibles testimonis, respectant sempre la confidencialitat.",
               "Si necessites orientació o acompanyament, contacta amb la Secció Sindical de CCOO de l’HRSC."
             ],
             "es": [
               "Prioriza tu seguridad y pide ayuda inmediata si existe riesgo.",
               "Comunica los hechos a la persona responsable y sigue el circuito interno de seguridad y prevención del centro.",
-              "Notifica el incidente a través del registro OSVASC de Sant Camil, aunque sea una agresión verbal y no haya lesiones.",
+              "Si la agresión es externa (de un paciente, familiar u otra persona ajena a la organización), notifícala en el registro OSVASC de Sant Camil, también si es verbal y no hay lesiones.",
+              "Si la violencia se produce entre profesionales, utiliza el circuito interno correspondiente: este formulario OSVASC no está previsto para esos casos.",
               "Anota la fecha, el lugar, los hechos y los posibles testigos, respetando siempre la confidencialidad.",
               "Si necesitas orientación o acompañamiento, contacta con la Sección Sindical de CCOO del HRSC."
             ]
@@ -1564,8 +1566,8 @@
         }
       ],
       "warning": {
-        "ca": "La notificació a l’OSVASC no substitueix els protocols interns ni l’assistència urgent quan calgui. No difonguis dades personals de pacients ni informació confidencial. La violència no forma part de la nostra feina.",
-        "es": "La notificación al OSVASC no sustituye los protocolos internos ni la asistencia urgente cuando sea necesaria. No difundas datos personales de pacientes ni información confidencial. La violencia no forma parte de nuestro trabajo."
+        "ca": "Aquest formulari OSVASC registra violència externa contra professionals; no les situacions entre professionals. La notificació no substitueix els protocols interns ni l’assistència urgent quan calgui. No difonguis dades personals ni informació confidencial. La violència no forma part de la nostra feina.",
+        "es": "Este formulario OSVASC registra violencia externa contra profesionales, no situaciones entre profesionales. La notificación no sustituye los protocolos internos ni la asistencia urgente cuando sea necesaria. No difundas datos personales ni información confidencial. La violencia no forma parte de nuestro trabajo."
       },
       "sourceNote": {
         "ca": "Informació basada en la campanya oficial «Respecta’ns» del Departament de Salut (03/12/2026), els materials de Canal Salut i el comunicat de CCOO Sant Camil sobre notificacions (21/10/2026). Resum sindical informatiu.",
