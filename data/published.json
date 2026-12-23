@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22.2",
+  "version": "2026-12-23.1",
   "sourceRoot": {
     "id": "1jhlNnz7VUSE-o4pvU0gtmoR8okMD2Xsb",
     "name": "WEB APP · CCOO CSAPG"
@@ -1479,6 +1479,117 @@
     }
   ],
   "meetings": [
+    {
+      "id": "csapg-ciberseguretat-nadal-2026-12-23",
+      "contentType": "communication",
+      "date": "2026-12-23",
+      "category": "organitzacio",
+      "source": "ccoo",
+      "title": {
+        "ca": "Restriccions d’accés als serveis digitals del CSAPG durant Nadal",
+        "es": "Restricciones de acceso a los servicios digitales del CSAPG durante Navidad"
+      },
+      "intro": {
+        "ca": "Del 23 de desembre de 2026 a l’11 de gener de 2027, el CSAPG restringirà l’accés a alguns serveis digitals des de fora dels centres. El correu i el Portal del treballador continuaran disponibles.",
+        "es": "Del 23 de diciembre de 2026 al 11 de enero de 2027, el CSAPG restringirá el acceso a algunos servicios digitales desde fuera de los centros. El correo y el Portal del trabajador seguirán disponibles."
+      },
+      "paragraphs": {
+        "ca": [
+          "Segons ha informat el CSAPG, la mesura segueix les recomanacions del CERT-EU per reduir el risc de ciberatacs durant les vacances de Nadal."
+        ],
+        "es": [
+          "Según ha informado el CSAPG, la medida sigue las recomendaciones del CERT-EU para reducir el riesgo de ciberataques durante las vacaciones de Navidad."
+        ]
+      },
+      "sections": [
+        {
+          "title": {
+            "ca": "Serveis sense accés des de fora dels centres",
+            "es": "Servicios sin acceso desde fuera de los centros"
+          },
+          "bullets": {
+            "ca": [
+              "REDCap",
+              "Nextcloud i Collabora Office",
+              "Intranet",
+              "Minerva",
+              "Equips de videoconferència Huawei",
+              "AISYN4MED",
+              "SAP Router",
+              "Gestió de la quarantena del correu electrònic",
+              "Arxivat de correu electrònic"
+            ],
+            "es": [
+              "REDCap",
+              "Nextcloud y Collabora Office",
+              "Intranet",
+              "Minerva",
+              "Equipos de videoconferencia Huawei",
+              "AISYN4MED",
+              "SAP Router",
+              "Gestión de la cuarentena del correo electrónico",
+              "Archivado de correo electrónico"
+            ]
+          }
+        },
+        {
+          "title": {
+            "ca": "Serveis que continuaran disponibles",
+            "es": "Servicios que seguirán disponibles"
+          },
+          "bullets": {
+            "ca": [
+              "Enviament i recepció de correu electrònic i accés al correu web",
+              "Portal del treballador",
+              "Portal d’aplicacions Citrix",
+              "Accessos VPN",
+              "Portal de Formació",
+              "Web pública"
+            ],
+            "es": [
+              "Envío y recepción de correo electrónico y acceso al correo web",
+              "Portal del trabajador",
+              "Portal de aplicaciones Citrix",
+              "Accesos VPN",
+              "Portal de Formación",
+              "Web pública"
+            ]
+          }
+        }
+      ],
+      "warning": {
+        "ca": "Si teniu prevista alguna activitat que requereixi l’accés extern a un dels serveis afectats, contacteu amb el Departament d’Informàtica pels canals habituals amb antelació.",
+        "es": "Si tenéis prevista alguna actividad que requiera acceso externo a uno de los servicios afectados, contactad con el Departamento de Informática por los canales habituales con antelación."
+      },
+      "sourceNote": {
+        "ca": "Font del comunicat de CCOO Sanitat · CSAPG — Avís del CSAPG del 23 de desembre de 2026.",
+        "es": "Fuente del comunicado de CCOO Sanitat · CSAPG — Aviso del CSAPG del 23 de diciembre de 2026."
+      },
+      "actions": [
+        {
+          "label": {
+            "ca": "Recomanacions del CERT-EU",
+            "es": "Recomendaciones del CERT-EU"
+          },
+          "url": "https://cert.europa.eu/blog/close-the-doors-before-the-break",
+          "style": "primary"
+        }
+      ],
+      "tags": [
+        "CSAPG",
+        "Nadal",
+        "Navidad",
+        "ciberseguretat",
+        "ciberseguridad",
+        "intranet",
+        "Citrix",
+        "VPN",
+        "Nextcloud",
+        "Minerva",
+        "correu",
+        "correo"
+      ]
+    },
     {
       "id": "hrsc-respectans-tolerancia-zero-2026-12-22",
       "contentType": "communication",
